@@ -5,12 +5,12 @@
   <link>https://github.com/Tiny-Hive/hive-link-releases</link>
   <description>Tiny Hive (Hive Link) updates</description>
 <item>
-  <title>v0.0.0-rc-34</title>
-  <pubDate>Sat, 19 Dec 2026 11:42:26 +0000</pubDate>
-  <sparkle:version>38</sparkle:version>
+  <title>v0.0.0-rc-35</title>
+  <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+  <sparkle:version>39</sparkle:version>
   <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
   <description><![CDATA[<!DOCTYPE html><html><head><meta charset="utf-8"><style>:root{color-scheme:light dark}body{margin:0;padding:12px 16px;font:13px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color:#1d1d1f;background:#ffffff}h2{font-size:13px;font-weight:600;margin:10px 0 4px}h2:first-child{margin-top:0}ul{margin:0;padding-left:18px}li{margin:2px 0}p{margin:4px 0}code{font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#f0f0f2;border-radius:4px;padding:0 3px}@media (prefers-color-scheme:dark){body{color:#f5f5f7;background:#1e1e1e}code{background:#2c2c2e}}</style></head><body><h2>What&#x27;s new</h2><ul><li><b>See when a bot last worked.</b> In a group&#x27;s Bots list, a resting bot set to Details shows when it last worked, with the model and context of its last turn.</li><li><b>New icons.</b> Icons across the app are redrawn in one style, and objects such as files and tools use a warm honey tone.</li><li><b>On Mac.</b> A chat notification shows the sender&#x27;s picture, or the group&#x27;s picture in a group. The app has a new identity: after this update, sign in again and allow notifications and the microphone once more.</li></ul><h2>Fixes</h2><ul><li>On Android, videos and files open again in the app you choose, and the notification and microphone hints point to Android&#x27;s Settings.</li><li>In an open row, a spinner moves from tool to tool, and your choice to fold a row is kept for each chat and bot.</li><li>A drag in a list no longer causes an error, and a photo or video caption sits on a solid panel.</li></ul></body></html>]]></description>
-  <enclosure url="https://github.com/Tiny-Hive/hive-link-releases/releases/download/v0.0.0-rc-34/hive-link-app-linux-x64-v0.0.0-rc-34.tar.gz" length="47262718" type="application/octet-stream" sparkle:edSignature="r8iQ+JbnXhi0e4e4SYMt89OBHFEy3I7yDRajZ5cG147zEiz2/QALejsmbnHp2GHJqRnjQXAqcGCpB5nPRMXaDw==" />
+  <enclosure url="https://github.com/Tiny-Hive/hive-link-releases/releases/download/v0.0.0-rc-35/hive-link-app-linux-x64-v0.0.0-rc-35.tar.gz" length="47365275" type="application/octet-stream" sparkle:edSignature="BhLU8CXUH56mjDuyxDF2IrNTI7zSEZjljjFQzAJwbXoWD0j2uWHNt2cg84QsWL76mU6POzIUA3O6LYeGMzcNCA==" />
 </item>
 </channel>
 </rss>
