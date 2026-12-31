@@ -5,12 +5,12 @@
   <link>https://github.com/Tiny-Hive/hive-link-releases</link>
   <description>Tiny Hive (Hive Link) updates</description>
   <item>
-    <title>v0.0.0-rc-52</title>
-    <pubDate>Thu, 31 Dec 2026 17:16:45 -0000</pubDate>
-    <sparkle:version>71</sparkle:version>
+    <title>v0.0.0-rc-53</title>
+    <pubDate>Thu, 31 Dec 2026 18:00:27 -0000</pubDate>
+    <sparkle:version>72</sparkle:version>
     <sparkle:shortVersionString>0.12.4</sparkle:shortVersionString>
-    <description><![CDATA[<!DOCTYPE html><html><head><meta charset="utf-8"><style>:root{color-scheme:light dark}body{margin:0;padding:12px 16px;font:13px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color:#1d1d1f;background:#ffffff}h2{font-size:13px;font-weight:600;margin:10px 0 4px}h2:first-child{margin-top:0}ul{margin:0;padding-left:18px}li{margin:2px 0}p{margin:4px 0}code{font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#f0f0f2;border-radius:4px;padding:0 3px}@media (prefers-color-scheme:dark){body{color:#f5f5f7;background:#1e1e1e}code{background:#2c2c2e}}</style></head><body><p>This version is for Android only.</p><h2>What&#x27;s new</h2><ul><li><b>Videos play in the app.</b> Open a video or a sound in a chat and it plays right there, with the same controls as on iPhone. If your phone can&#x27;t play one, <b>Open with…</b> hands it to another app.</li></ul><h2>Fixes</h2><ul><li>The card about the number on the app&#x27;s icon now shows only once, and <b>Go to Settings</b> or <b>×</b> closes it for good.</li></ul></body></html>]]></description>
-    <enclosure url="https://github.com/Tiny-Hive/hive-link-releases/releases/download/v0.0.0-rc-52/hive-link-app-android-v0.0.0-rc-52.apk" length="155760108" type="application/vnd.android.package-archive" sha256="1499c02c6e323eb4a9fee5516624fb921d16708460aa8d50554279e12c16fa6c" />
+    <description><![CDATA[<!DOCTYPE html><html><head><meta charset="utf-8"><style>:root{color-scheme:light dark}body{margin:0;padding:12px 16px;font:13px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color:#1d1d1f;background:#ffffff}h2{font-size:13px;font-weight:600;margin:10px 0 4px}h2:first-child{margin-top:0}ul{margin:0;padding-left:18px}li{margin:2px 0}p{margin:4px 0}code{font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#f0f0f2;border-radius:4px;padding:0 3px}@media (prefers-color-scheme:dark){body{color:#f5f5f7;background:#1e1e1e}code{background:#2c2c2e}}</style></head><body><p>This version is for Android only.</p><h2>What&#x27;s new</h2><ul><li><b>Videos play in the app.</b> Open a video or an audio file (MP3, M4A or WAV) in a chat and it plays right there, with a time bar and a mute button. If your phone can&#x27;t play one, <b>Open with…</b> hands it to another app.</li><li><b>Read what&#x27;s new first.</b> From now on, the card that tells you about an update has <b>What&#x27;s new</b>: tap it to read what the update brings before you install it. For the version you have, go to <b>Settings › About</b>.</li></ul><h2>Fixes</h2><ul><li>The card about the number on the app&#x27;s icon now shows only once, and <b>Go to Settings</b> or <b>×</b> closes it for good.</li></ul></body></html>]]></description>
+    <enclosure url="https://github.com/Tiny-Hive/hive-link-releases/releases/download/v0.0.0-rc-53/hive-link-app-android-v0.0.0-rc-53.apk" length="155819171" type="application/vnd.android.package-archive" sha256="85c0fef8d6f8f2b0a2e3952d84558a50ae1609529476ff368ea73e4076840660" />
   </item>
 </channel>
 </rss>
